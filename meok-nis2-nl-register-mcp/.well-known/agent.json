@@ -1,0 +1,59 @@
+{
+  "name": "meok-nis2-de-register-mcp",
+  "description": "Germany NIS2 BSI registration MCP. Generates BSI-portal-ready (Mein Unternehmenskonto) registration",
+  "url": "https://proofof.ai/scorecard/meok-nis2-de-register-mcp.html",
+  "version": "1.0.9",
+  "protocolVersion": "0.2.0",
+  "provider": {
+    "organization": "MEOK AI Labs",
+    "url": "https://meok.ai"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": [
+    {
+      "id": "validate_org_profile",
+      "name": "Validate Org Profile",
+      "description": "validate_org_profile via meok-nis2-de-register-mcp",
+      "tags": [
+        "mcp",
+        "compliance"
+      ]
+    },
+    {
+      "id": "generate_bsi_packet",
+      "name": "Generate Bsi Packet",
+      "description": "generate_bsi_packet via meok-nis2-de-register-mcp",
+      "tags": [
+        "mcp",
+        "compliance"
+      ]
+    },
+    {
+      "id": "submit_to_mein_unternehmenskonto",
+      "name": "Submit To Mein Unternehmenskonto",
+      "description": "submit_to_mein_unternehmenskonto via meok-nis2-de-register-mcp",
+      "tags": [
+        "mcp",
+        "compliance"
+      ]
+    },
+    {
+      "id": "signed_registration_proof",
+      "name": "Signed Registration Proof",
+      "description": "signed_registration_proof via meok-nis2-de-register-mcp",
+      "tags": [
+        "mcp",
+        "compliance"
+      ]
+    }
+  ]
+}

@@ -1,28 +1,33 @@
-# Meok Nis2 De Register MCP
-
-> Germany NIS2 BSI register product — track Section 30/32 reporting timelines, KRITIS classificatio...
-
-`meok-nis2-de-register-mcp` is a Model Context Protocol (MCP) server by MEOK AI Labs.
+# meok-nis2-de-register-mcp
+# **BSI-portal-ready NIS2 registration packets for German Mittelstand orgs.**
 
 ## Install
-
 ```bash
 pip install meok-nis2-de-register-mcp
 ```
 
-Or run without installing:
-
-```bash
-uvx meok-nis2-de-register-mcp
-```
+## Auth & Rate Limits
+- Free tier: 10 calls/day. No API key required.
+- Pro tier (£79/mo): unlimited + signed attestations.
+- Enterprise (£1,499/mo): white-label.
 
 ## Tools
 
-See the package README for the full tool list: https://pypi.org/project/meok-nis2-de-register-mcp/
+### `validate_org_profile`
+Determine whether a German org is in scope for NIS2 + classify entity type
 
-## Links
+### `generate_bsi_packet`
+Generate the BSI-portal-ready registration packet. Pro tier required.
 
-- Source: https://github.com/CSOAI-ORG/meok-nis2-de-register-mcp
-- PyPI: https://pypi.org/project/meok-nis2-de-register-mcp/
-- MEOK AI Labs: https://meok.ai
-- Council of AI: https://councilof.ai
+### `submit_to_mein_unternehmenskonto`
+Returns the field-by-field submission walkthrough for the BSI portal.
+
+### `signed_registration_proof`
+Generate a HMAC-SHA256 signed attestation of NIS2 registration completion.
+
+
+## Maintainer
+MEOK AI Labs · hello@meok.ai · https://meok.ai · MIT licensed
+
+## Pairs with
+Governance moat: pair this tool with any of MEOK's 38 governance MCPs (EU AI Act, DORA, NIS2, CRA, GDPR, ISO 42001, etc.) for full compliance coverage.

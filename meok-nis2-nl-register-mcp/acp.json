@@ -1,0 +1,22 @@
+{
+  "acpVersion": "0.1",
+  "agent": {
+    "name": "meok-nis2-de-register-mcp",
+    "description": "Germany NIS2 BSI registration MCP. Generates BSI-portal-ready (Mein Unternehmenskonto) registration",
+    "version": "1.0.9",
+    "provider": "MEOK AI Labs",
+    "interfaces": [
+      {
+        "type": "mcp",
+        "transport": "stdio",
+        "package": "meok-nis2-de-register-mcp"
+      }
+    ],
+    "capabilities": [
+      "validate_org_profile",
+      "generate_bsi_packet",
+      "submit_to_mein_unternehmenskonto",
+      "signed_registration_proof"
+    ]
+  }
+}
